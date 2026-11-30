@@ -2,60 +2,12 @@
   "logo": "/images/logo-2-6.webp",
   "uoaLogo": "/images/uoa-logo-white.webp",
   "fbIcon": "/images/uoa-icon-fb.webp",
-  "leaflet": "/files/UOA-Leaflet-1.pdf",
-  "en": {
-    "home": "/",
-    "information": "Information",
-    "address": "Address",
-    "followUs": "Follow Us",
-    "leafletTop": "Leaflet download",
-    "leafletBottom": "Download Leaflet",
-    "companyTitle": "Contact",
-    "phone": "Phone",
-    "aboutTitle": "About UOA Vietnam",
-    "menu": [
-      [
-        "About",
-        "https://uoa.com.vn/"
-      ],
-      [
-        "Expertise",
-        "https://uoa.com.vn/expertise/"
-      ],
-      [
-        "Projects",
-        "https://uoa.com.vn/projects/"
-      ],
-      [
-        "News",
-        "https://uoa.com.vn/news/"
-      ],
-      [
-        "Careers",
-        "https://uoa.com.vn/careers/"
-      ],
-      [
-        "Contact",
-        "https://uoa.com.vn/contact/"
-      ],
-      [
-        "Privacy Policy",
-        "https://uoa.com.vn/privacy-policy/"
-      ]
-    ],
-    "newsletter": "Sign up for Newsletters",
-    "emailPlaceholder": "Email Address",
-    "subscribe": "Subscribe",
-    "followShort": "Follow us:",
-    "copyright": "Copyright © 2026 NAD Technologies. All rights reserved."
-  },
   "vi": {
-    "home": "/vi/trang-chu/",
+    "home": "/",
     "information": "Thông tin",
     "address": "Địa chỉ",
     "followUs": "Theo dõi chúng tôi",
     "leafletTop": "Tải brochure",
-    "leafletBottom": "Tải Leaflet",
     "companyTitle": "LIÊN HỆ",
     "phone": "ĐT",
     "aboutTitle": "VỀ UOA VIỆT NAM",
