@@ -1,0 +1,94 @@
+{
+  "en": [
+    {
+      "label": "UOA PARC TOWER",
+      "target": "home1"
+    },
+    {
+      "label": "OUR STORY",
+      "target": "home2"
+    },
+    {
+      "label": "SURROUNDED BY THE CITY'S ICONS",
+      "target": "home4"
+    },
+    {
+      "label": "STACKING PLAN",
+      "target": "home5"
+    },
+    {
+      "label": "PREMIUM OFFICES",
+      "target": "home7"
+    },
+    {
+      "label": "KEY FEATURES",
+      "target": "home13"
+    },
+    {
+      "label": "CERTIFICATES AWARDS",
+      "target": "home15"
+    },
+    {
+      "label": "REGISTER YOUR INTEREST",
+      "target": "home16"
+    },
+    {
+      "label": "DEVELOPER",
+      "target": "home17_1"
+    },
+    {
+      "label": "DESIGN TEAM",
+      "target": "home18"
+    },
+    {
+      "label": "NEWS",
+      "target": "news"
+    }
+  ],
+  "vi": [
+    {
+      "label": "UOA PARC TOWER",
+      "target": "home1"
+    },
+    {
+      "label": "Câu chuyện thương hiệu",
+      "target": "home2"
+    },
+    {
+      "label": "Được bao quanh bởi các công trình biểu tượng",
+      "target": "home4"
+    },
+    {
+      "label": "Cấu trúc phân tầng",
+      "target": "home5"
+    },
+    {
+      "label": "Văn phòng cao cấp",
+      "target": "home7"
+    },
+    {
+      "label": "Tiện ích cao cấp",
+      "target": "home13"
+    },
+    {
+      "label": "Chứng nhận & giải thưởng",
+      "target": "home15"
+    },
+    {
+      "label": "Đăng ký nhận thông tin",
+      "target": "home16"
+    },
+    {
+      "label": "Chủ đầu tư",
+      "target": "home17_1"
+    },
+    {
+      "label": "Đội ngũ thiết kế",
+      "target": "home18"
+    },
+    {
+      "label": "Tin tức",
+      "target": "news"
+    }
+  ]
+}
