@@ -1,0 +1,990 @@
+{
+  "en": {
+    "locale": "en",
+    "title": "Trang chủ | PARC TOWER",
+    "description": "Every great metropolis has its own pulse, and UOA Parc Tower puts you at the very center of it. This is where the city’s heartbeat aligns with your pursuit of excellence.",
+    "sections": [
+      {
+        "id": "home1",
+        "headings": [
+          "UOA PARC TOWER"
+        ],
+        "texts": [
+          "The Grade A Office Building at the Heart of the City",
+          "contact us"
+        ],
+        "images": [
+          {
+            "src": "/images/frame-2144772764-1400x516.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/property-1variant2.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home2",
+        "headings": [
+          "OUR STORY",
+          "PULSE OF THE CITY",
+          "PULSE OF PROGRESS",
+          "PULSE OF HERITAGE",
+          "PULSE OF BALANCE"
+        ],
+        "texts": [
+          "Every great metropolis has its own pulse, and UOA Parc Tower puts you at the very center of it. This is where the city’s heartbeat aligns with your pursuit of excellence.",
+          "A place powered by the flaming energy of forward-thinking mindset. Every beat is in sync with the endless progress of a rising metropolis.",
+          "The tower blends seamlessly into the cultural rhythm of character-rich local streets and landmarks that boast a proud, timeless beauty.",
+          "Right in the energetic center of the city, the peaceful greenery of Le Van Tam Park helps reclaim your essential balance in body, mind, and spirit."
+        ],
+        "images": [
+          {
+            "src": "/images/rectangle-18412-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18412-2.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18412-3.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home4",
+        "headings": [
+          "Surrounded by the City's Icons"
+        ],
+        "texts": [
+          "Metro No.4 @Le Van Tam Station",
+          "Metro No.9 @Planning Station",
+          "Metro Bason Station",
+          "Bach Dang Waterbus Station",
+          "Tan Son Nhat International Airport"
+        ],
+        "images": [
+          {
+            "src": "/images/mask-group-52.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-187.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/01--e2-80-94-consulate-of-china-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-196.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/02--e2-80-94-consulate-of-france-571x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-197.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/03--e2-80-94-consulate-of-british.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-198.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/04--e2-80-94-consulate-of-united-states-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-195.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/05--e2-80-94-consulate-of-germany.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-188.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/06--e2-80-94-consulate-of-thailand-532x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-189.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/07--e2-80-94-consulate-of-japan-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-190.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/08--e2-80-94-consulate-of-russia-800x360.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-191.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/la-cc-83nh-su-cc-9b-cc-a3-qua-cc-81n-nam-phi-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-194.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/10--e2-80-94-consulate-of-laos-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-193.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/consulate-of-italy-712x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-192.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/12--e2-80-94-consulate-of-korea-566x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/le-van-tam-681x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/tan-dinh-601x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/novatel-534x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ho-cc-82tel-des-arts-saigon-602x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/05--e2-80-94-jw-marriott-hotel-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/notre-dame-cathedral-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/independence-palace-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/saigon-opera-house-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/nguyen-hue-walking-street-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/bitexco-financial-tower-574x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ben-thanh-market-663x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/thu-thiem-new-urban-area-688x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/landmark-81-628x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ta-cc-80u-metro-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/le-van-tam-station-719x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/metro-bason-711x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/be-cc-82-cc-81n-ba-cc-a3ch-da-cc-86-cc-80ng-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/sa-cc-82n-bay-tsn-516x400.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home5",
+        "headings": [
+          "STACKING PLAN"
+        ],
+        "texts": [
+          "UOA Parc Tower creates a seamless work ecosystem, with flexible floor-by-floor expansion. 08 smart TKE elevators ensure smooth circulation and uninterrupted productivity."
+        ],
+        "images": [
+          {
+            "src": "/images/rectangle-184145.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18414.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18416.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18417.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/group-1000008176-2.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home7",
+        "headings": [
+          "PREMIUM OFFICES",
+          "TEST FIT (1-TENANT)",
+          "TEST FIT (2-TENANT)",
+          "4-TENANT"
+        ],
+        "texts": [
+          "for the Next Wave of Future-makers",
+          "14,300 m²",
+          "715 m²",
+          "2.9 m",
+          "100 mm",
+          "This diagram is for illustrative purposes only. Floor usage, layouts, technical specifications, and spatial configurations are subject to final design development and relevant authority approvals.",
+          "Click to view"
+        ],
+        "images": [
+          {
+            "src": "/images/premium-offices-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/scene-05_angle-02_wide-shot_00000_1-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-173.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-174.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-174-1.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home13",
+        "headings": [
+          "KEY Features"
+        ],
+        "texts": [
+          "Defining the Higher Standard for Modern Workspace",
+          "360° panoramic views of Le Van Tam Park & Skyline.",
+          "Grand lobby of 8.5m ceiling height.",
+          "03 dedicated basements for parking, with EV charging.",
+          "Premium arrival experience with dedicated counters.",
+          "QR Code for access control; 24/7 CCTV.",
+          "High-speed contactless elevators featuring DCS & turnstile integration.",
+          "Smart centralized chiller system ensures stable temperatures and energy efficiency.",
+          "Double-glazed Low-E façades reduce heat gain and noise for greater comfort.",
+          "Column-free floorplates with perimeter columns maximize usable space, layout flexibility, and unobstructed views."
+        ],
+        "images": [
+          {
+            "src": "/images/frame-2144771974.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-179.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/frame-2144771975.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_01.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-176.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_02.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_03.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_05.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/tally-4-1.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home15",
+        "headings": [
+          "Certificate Awards",
+          "Targeting LEED Gold Certificate",
+          "Targeting WELL Gold Certificate"
+        ],
+        "texts": [
+          "Setting the Benchmark for Green and Sustainable Development.",
+          "Occupant health and well-being through optimized air, water, and comfort."
+        ],
+        "images": [
+          {
+            "src": "/images/image-11.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home16",
+        "headings": [
+          "Register Your Interest"
+        ],
+        "texts": [
+          "To learn more, please provide your contact information. Our Consultant will be in touch with you shortly. Hotline: 0859.571.638 Email: nad.duyna@gmail.com"
+        ],
+        "images": [
+          {
+            "src": "/images/qr-code_uoa-parc-tower-400x400.webp",
+            "alt": "QR code"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home17_1",
+        "headings": [],
+        "texts": [
+          "View more"
+        ],
+        "images": [
+          {
+            "src": "/images/logo-5.webp",
+            "alt": ""
+          }
+        ],
+        "links": [
+          {
+            "label": "View more",
+            "href": "https://uoa.com.vn"
+          }
+        ]
+      },
+      {
+        "id": "home18",
+        "headings": [
+          "Architecture Design",
+          "Interior Design",
+          "Landscape Design"
+        ],
+        "texts": [],
+        "images": [
+          {
+            "src": "/images/partner_03.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/partner_01.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/edo-yvonne-design-assembly-logo-800x243.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "news",
+        "headings": [
+          "NEWS",
+          "Flexible workspaces gain ground as Vietnam’s startup scene expands",
+          "UOA recognised for standout M&A deal in Ho Chi Minh City",
+          "UOA expands Vietnam footprint through $68 mln land acquisition in HCMC",
+          "Chee Khiang: “Designing UOA Parc Tower is like narrating a poem”"
+        ],
+        "texts": [
+          "23/03/2026",
+          "12/12/2025",
+          "26/09/2025",
+          "10/11/2026"
+        ],
+        "images": [
+          {
+            "src": "/images/sky5535-enhanced-nr-scaled-1-1278x800.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/event-photo-scaled-1-1233x800.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/perspective-hcmc-cbd-project-uoa-vietnam-260925-1-2242-1546.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ck-interview-video-thumb-1400x788.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      }
+    ]
+  },
+  "vi": {
+    "locale": "vi",
+    "title": "Trang chủ | PARC TOWER",
+    "description": "Mỗi thành phố đều vận hành theo nhịp sống riêng, và UOA Parc Tower đưa bạn đến tâm điểm của nhịp sống ấy. Chính tại nơi đây, nhịp đập của thành phố đồng điệu cùng khát vọng vươn tới đỉnh cao của những vị chủ nhân tương lai.",
+    "sections": [
+      {
+        "id": "home1",
+        "headings": [
+          "UOA PARC TOWER"
+        ],
+        "texts": [
+          "Tòa nhà văn phòng hạng A tại trung tâm thành phố",
+          "liên hệ"
+        ],
+        "images": [
+          {
+            "src": "/images/frame-2144772764-1400x516.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/property-1variant2.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home2",
+        "headings": [
+          "Câu chuyện thương hiệu",
+          "Nhịp sống thành phố",
+          "Sống nhịp thịnh vượng",
+          "Sống nhịp di sản",
+          "Sống nhịp cân bằng"
+        ],
+        "texts": [
+          "Mỗi thành phố đều vận hành theo một nhịp sống riêng, và UOA Parc Tower đưa bạn đến tâm điểm của nhịp sống ấy. Chính tại nơi đây, nhịp đập của thành phố đồng điệu cùng khát vọng vươn tới đỉnh cao của những chủ nhân tương lai.",
+          "Hòa cùng nhịp phát triển của thành phố, nơi đây quy tụ những trái tim đầy khát vọng, những tư duy tiên phong và nguồn năng lượng không ngừng bứt phá kiến tạo những thành tựu mới.",
+          "Tòa nhà hòa mình vào dòng chảy văn hóa từ những con phố lâu đời đậm bản sắc địa phương và những công trình có vẻ đẹp kiêu hãnh vượt thời gian.",
+          "Giữa sự sôi động của siêu đô thị, khoảng xanh tĩnh lặng của công viên Lê Văn Tám sẽ giúp bạn tìm lại sự cân bằng nguyên bản cho thân, tâm, trí."
+        ],
+        "images": [
+          {
+            "src": "/images/rectangle-18412-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18412-2.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18412-3.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home4",
+        "headings": [
+          "Được bao quanh bởi các công trình biểu tượng"
+        ],
+        "texts": [
+          "Tuyến Metro số 4 @Ga Lê Văn Tám",
+          "Tuyến Metro số 9 @Ga Quy hoạch",
+          "Ga Metro Ba Son",
+          "Bến buýt đường sông Bạch Đằng",
+          "Sân bay Quốc tế Tân Sơn Nhất"
+        ],
+        "images": [
+          {
+            "src": "/images/map.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-187.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/01--e2-80-94-consulate-of-china-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-196.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/02--e2-80-94-consulate-of-france-571x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-197.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/03--e2-80-94-consulate-of-british.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-198.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/04--e2-80-94-consulate-of-united-states-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-195.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/05--e2-80-94-consulate-of-germany.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-188.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/06--e2-80-94-consulate-of-thailand-532x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-189.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/07--e2-80-94-consulate-of-japan-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-190.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/08--e2-80-94-consulate-of-russia-800x360.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-191.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/la-cc-83nh-su-cc-9b-cc-a3-qua-cc-81n-nam-phi-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-194.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/10--e2-80-94-consulate-of-laos-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-193.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/consulate-of-italy-712x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-192.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/12--e2-80-94-consulate-of-korea-566x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/le-van-tam-681x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/tan-dinh-601x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/novatel-534x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ho-cc-82tel-des-arts-saigon-602x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/05--e2-80-94-jw-marriott-hotel-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/notre-dame-cathedral-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/independence-palace-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/saigon-opera-house-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/nguyen-hue-walking-street-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/bitexco-financial-tower-574x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ben-thanh-market-663x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/thu-thiem-new-urban-area-688x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/landmark-81-628x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ta-cc-80u-metro-533x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/le-van-tam-station-719x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/metro-bason-711x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/be-cc-82-cc-81n-ba-cc-a3ch-da-cc-86-cc-80ng-600x400.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/sa-cc-82n-bay-tsn-516x400.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home5",
+        "headings": [
+          "CẤU TRÚC PHÂN TẦNG"
+        ],
+        "texts": [
+          "UOA Parc Tower mang đến hệ sinh thái làm việc linh hoạt, dễ dàng mở rộng theo từng tầng. 08 thang máy thông minh TKE đảm bảo lưu thông nhanh chóng, vận hành thông suốt."
+        ],
+        "images": [
+          {
+            "src": "/images/rectangle-184145.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18414.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18416.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle-18417.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/plan.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home7",
+        "headings": [
+          "PREMIUM OFFICES",
+          "BỐ TRÍ THỬ NGHIỆM (1 VĂN PHÒNG)",
+          "BỐ TRÍ THỬ NGHIỆM (2 VĂN PHÒNG)",
+          "BỐ TRÍ THỬ NGHIỆM (4 VĂN PHÒNG)"
+        ],
+        "texts": [
+          "Điểm đón làn sóng những nhà kiến tạo mới",
+          "14,300 m²",
+          "715 m²",
+          "2.9 m",
+          "100 mm",
+          "Sơ đồ này chỉ mang tính chất minh họa. Việc sử dụng tầng, mặt bằng, thông số kỹ thuật và cấu hình không gian có thể thay đổi tùy theo sự phát triển thiết kế cuối cùng và sự phê duyệt của cơ quan chức năng có thẩm quyền.",
+          "Bấm để xem"
+        ],
+        "images": [
+          {
+            "src": "/images/premium-offices-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/scene-05_angle-02_wide-shot_00000_1-1.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-173.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-174.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-174-1.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home13",
+        "headings": [
+          "Tiện ích cao cấp"
+        ],
+        "texts": [
+          "Thiết lập chuẩn mực mới cho không gian làm việc.",
+          "Tầm nhìn 360° ôm trọn công viên Lê Văn Tám và không gian đô thị.",
+          "Trần cao sảnh 8.5m.",
+          "03 tầng hầm đậu xe riêng biệt, trang bị trạm sạc EV.",
+          "Trải nghiệm đón tiếp cao cấp với quầy lễ tân riêng biệt.",
+          "Tích hợp kiểm soát ra vào thông qua QR Code, kết hợp giám sát camera 24/7.",
+          "Thang máy thông minh không tiếp xúc, tốc độ cao, kết nối với hệ thống DCS và hệ thống cửa xoay kiểm soát ra vào.",
+          "Hệ thống chiller trung tâm thông minh đảm bảo nhiệt độ ổn định, tối ưu năng lượng.",
+          "Mặt dựng kính hộp Low-E giúp giảm hấp thụ nhiệt, cách âm hiệu quả, tối ưu sự thoải mái.",
+          "Mặt bằng không cột giữa, cột bố trí quanh chu vi tối đa hóa diện tích sử dụng, linh hoạt bố trí và mở rộng tầm nhìn."
+        ],
+        "images": [
+          {
+            "src": "/images/frame-2144771974.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-179.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/frame-2144771975.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_01.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/image-176.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_02.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_03.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/key-feature_05.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/tally-4-1.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home15",
+        "headings": [
+          "Chứng nhận giải thưởng",
+          "Hướng đến Chứng Chỉ LEED Gold",
+          "Hướng đến Chứng Chỉ WELL Gold"
+        ],
+        "texts": [
+          "Tiên phong kiến tạo chuẩn mực phát triển xanh và bền vững.",
+          "Nâng cao sức khỏe và trải nghiệm người dùng nhờ tối ưu chất lượng không khí, nguồn nước và tiện nghi."
+        ],
+        "images": [
+          {
+            "src": "/images/image-11.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/rectangle.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home16",
+        "headings": [
+          "ĐĂNG KÝ NHẬN THÔNG TIN"
+        ],
+        "texts": [
+          "Vui lòng để lại thông tin liên hệ để tìm hiểu thêm. Chuyên viên tư vấn sẽ sớm liên hệ với quý khách. Hotline: 0859.571.638 Email: nad.duyna@gmail.com"
+        ],
+        "images": [
+          {
+            "src": "/images/qr-code_uoa-parc-tower-400x400.webp",
+            "alt": "Mã QR"
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "home17_1",
+        "headings": [],
+        "texts": [
+          "Xem thêm"
+        ],
+        "images": [
+          {
+            "src": "/images/logo-5.webp",
+            "alt": ""
+          }
+        ],
+        "links": [
+          {
+            "label": "Xem thêm",
+            "href": "https://uoa.com.vn"
+          }
+        ]
+      },
+      {
+        "id": "home18",
+        "headings": [
+          "Thiết kế kiến trúc",
+          "Thiết kế nội thất",
+          "Thiết kế cảnh quan"
+        ],
+        "texts": [],
+        "images": [
+          {
+            "src": "/images/partner_03.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/partner_01.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/edo-yvonne-design-assembly-logo-800x243.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      },
+      {
+        "id": "news",
+        "headings": [
+          "TIN TỨC",
+          "Flexible workspaces gain ground as Vietnam’s startup scene expands",
+          "UOA recognised for standout M&A deal in Ho Chi Minh City",
+          "UOA expands Vietnam footprint through $68 mln land acquisition in HCMC",
+          "Chee Khiang: “Thiết kế UOA Parc Tower tựa như kể một bài thơ”"
+        ],
+        "texts": [
+          "23/03/2026",
+          "12/12/2025",
+          "26/09/2025",
+          "10/11/2026"
+        ],
+        "images": [
+          {
+            "src": "/images/sky5535-enhanced-nr-scaled-1-1278x800.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/event-photo-scaled-1-1233x800.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/perspective-hcmc-cbd-project-uoa-vietnam-260925-1-2242-1546.webp",
+            "alt": ""
+          },
+          {
+            "src": "/images/ck-interview-video-thumb-1400x788.webp",
+            "alt": ""
+          }
+        ],
+        "links": []
+      }
+    ]
+  }
+}
