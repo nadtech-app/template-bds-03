@@ -5,7 +5,7 @@ export const metadata = { title: "Page Not Found | PARC TOWER" };
 
 export default function GlobalNotFound() {
   return (
-    <html lang="en">
+    <html lang="vi">
       <body className="flex min-h-screen flex-col items-center justify-center gap-4 bg-[#eaf3fd] text-[#16212d]">
         <h1 className="text-4xl">404</h1>
         <Link href="/" className="underline">UOA PARC TOWER</Link>

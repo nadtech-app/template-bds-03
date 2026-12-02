@@ -3,13 +3,11 @@ import contact from "@/data/contact.json";
 import footer from "@/data/footer.json";
 
 const DownloadIcon = () => (
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-    <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
-  </svg>
+  <i className="fa-solid fa-download" style={{ fontSize: 18 }} aria-hidden="true" />
 );
 
-export function Footer({ locale }: { locale: "en" | "vi" }) {
-  const t = footer[locale];
+export function Footer() {
+  const t = footer.vi;
   return (
     <footer id="footer" className="footer-wrapper site-footer">
       <div className="grid-container">
